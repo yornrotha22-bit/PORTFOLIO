@@ -1,15 +1,16 @@
 export const personal = {
   name: 'Rotha Yorn',
-  title: 'Web Developer & IT Student',
+  title: 'Web Developer & Computer Science Student',
   location: 'Phnom Penh, Cambodia',
   availability: 'Open to opportunities',
-  profileImage: '/image/e4b8c8ff-8dfe-494a-8c4e-e9f56275cc3c.png',
+  profileImage: '/image/profile.jpg',
+  workspaceImage: '/image/workspace.jpg',
   email: 'yornrotha22@gmail.com',
   github: 'https://github.com/yornrotha22-bit',
   facebook: 'https://web.facebook.com/yorn.rotha.918176',
   telegram: 'https://t.me/daddy_tha',
-  cv: '/Yorn%20Rotha%20-%20CV%20.pdf',
-  bio: 'I’m an IT student at the Royal University of Phnom Penh with a growing passion for building useful, thoughtful experiences on the web. I enjoy exploring both frontend and backend development, learning by making, and finding simple ways to solve everyday problems with technology.',
+  cv: '/Yorn-Rotha-CV.pdf',
+  bio: 'I’m a Computer Science student at the Royal University of Phnom Penh with a growing passion for building useful, thoughtful experiences on the web. I enjoy exploring both frontend and backend development, learning by making, and finding simple ways to solve everyday problems with technology.',
 
 }
 
@@ -21,9 +22,9 @@ export const skills = [
 ]
 
 export const projects = [
-  // Paste each project's Live Demo or GitHub URL between the quotes after url:.
+  // url = live demo link, repo = GitHub repository. Leave a field empty when it is not available.
   {
-    number: '01', title: 'KStore', url: '', type: 'E-commerce concept', typeKm: 'គម្រោងលក់ទំនិញតាមអនឡាញ',
+    number: '01', title: 'KStore', url: '', repo: 'https://github.com/yornrotha22-bit/E-Commerce', type: 'E-commerce concept', typeKm: 'គម្រោងលក់ទំនិញតាមអនឡាញ',
     description: 'An online shopping concept for mobile phones and accessories, designed around easy product browsing and a modern shopping experience.',
     descriptionKm: 'ប្រព័ន្ធលក់ទំនិញតាមអនឡាញសម្រាប់ទូរស័ព្ទ និងគ្រឿងបន្លាស់ ដោយផ្តោតលើការស្វែងរកផលិតផលងាយស្រួល និងបទពិសោធន៍ទិញទំនិញទំនើប។',
     status: 'Web app', statusKm: 'កម្មវិធីគេហទំព័រ', stack: ['C#', 'ASP.NET Core MVC', 'PostgreSQL', 'Razor Views'],
@@ -73,10 +74,10 @@ export const projects = [
       presentationTitle: 'Short presentation script',
       presentation: 'This project is an e-commerce system for an online store. It uses C# and ASP.NET Core MVC to build the website, PostgreSQL to store data, and Entity Framework Core to connect to the database. Customers can browse products, add items to a cart, and place orders. Administrators can manage products, inventory, orders, and reports.',
     },
-    accent: 'sage', initials: 'RS', image: '/image/image.png'
+    accent: 'sage', initials: 'RS', image: '/image/kstore.jpg'
   },
   {
-    number: '02', title: 'University Management System (UMS)', url: '', type: 'Academic project', typeKm: 'គម្រោងសិក្សា',
+    number: '02', title: 'University Management System (UMS)', url: '', repo: '', type: 'Academic project', typeKm: 'គម្រោងសិក្សា',
     description: 'A web-based university management system with a user-facing application and a backend API. It supports student, academic, staff, finance, library, and reporting workflows with access controlled by user roles.',
     descriptionKm: 'University Management System (UMS) គឺជាប្រព័ន្ធគ្រប់គ្រងសាកលវិទ្យាល័យតាមគេហទំព័រ។ វាមានកម្មវិធីសម្រាប់អ្នកប្រើប្រាស់ និង API សម្រាប់ដំណើរការទិន្នន័យនៅផ្នែកខាងក្រោយ។ ប្រព័ន្ធនេះជួយគ្រប់គ្រងនិស្សិត ការសិក្សា បុគ្គលិក ហិរញ្ញវត្ថុ បណ្ណាល័យ និងរបាយការណ៍ ដោយកំណត់សិទ្ធិតាមតួនាទីអ្នកប្រើ។',
     status: 'Web app', statusKm: 'កម្មវិធីគេហទំព័រ', stack: ['React 19', 'Laravel 12', 'PHP 8.2+', 'PostgreSQL 14+'],
@@ -142,12 +143,12 @@ export const projects = [
       presentationTitle: 'About a 30-second presentation',
       presentation: 'My project is called the University Management System, or UMS. It is a web system for managing university work such as student records, course registration, attendance, grades, payments, and the library. I use React for the frontend, Laravel and PHP for the backend API, and PostgreSQL to store data. The system also assigns permissions by role so each user can access the tools they need.',
     },
-    accent: 'blue', initials: 'UA', image: '/image/Screenshot 2026-10-25 223409.png'
+    accent: 'blue', initials: 'UA', image: '/image/ums.jpg'
   },
-  { number: '03', title: '24-Hour Food', url: '', type: 'Food delivery platform', typeKm: 'ប្រព័ន្ធដឹកជញ្ជូនអាហារ', description: 'A food delivery platform with customer, restaurant, rider, and super admin roles. Restaurants can list meals, customers can place orders, and riders handle deliveries.', descriptionKm: 'ប្រព័ន្ធដឹកជញ្ជូនអាហារដែលមានតួនាទីអតិថិជន ភោជនីយដ្ឋាន អ្នកដឹកជញ្ជូន និងអ្នកគ្រប់គ្រងធំ។ ភោជនីយដ្ឋានអាចដាក់ម្ហូបលក់ អតិថិជនអាចបញ្ជាទិញ ហើយអ្នកដឹកជញ្ជូនទទួលបន្ទុកដឹកជញ្ជូន។', status: 'Web app', statusKm: 'កម្មវិធីគេហទំព័រ', stack: ['React', 'Laravel','PostgreSQL'], accent: 'peach', initials: 'FD', image: '/image/Screenshot 2026-10-25 225543.png' },
-  { number: '04', title: 'Digital Menu', titleKm: 'ម៉ឺនុយឌីជីថល', url: '', type: 'Restaurant digital menu', typeKm: 'ម៉ឺនុយឌីជីថលសម្រាប់ភោជនីយដ្ឋាន', description: 'A bilingual restaurant menu guests can open on their phones by scanning a QR code. Browse food by category, search dishes, switch languages, and view photos, descriptions, prices, and Popular or Sold out labels. Includes Wi-Fi password copy and Google Maps directions in a responsive glassmorphism design with light and dark modes and keyboard focus support.', descriptionKm: 'ទំព័រម៉ឺនុយឌីជីថលពីរភាសា ដែលភ្ញៀវអាចបើកតាមទូរស័ព្ទដោយស្កេន QR Code។ អាចស្វែងរកមុខម្ហូប មើលតាមប្រភេទម្ហូបសំខាន់ ស៊ុប ភេសជ្ជៈ និងបង្អែម ប្តូរភាសា ព្រមទាំងមើលរូបថត ការពិពណ៌នា និងតម្លៃ។ មានស្លាកបង្ហាញមុខម្ហូបពេញនិយម ឬអស់ពីស្តុក ប៊ូតុងចម្លងពាក្យសម្ងាត់ Wi-Fi និងបើកទីតាំង Google Maps។ រចនាឱ្យសមនឹងអេក្រង់ផ្សេងៗ គាំទ្ររបៀបពន្លឺ និងងងឹត ព្រមទាំងការប្រើប្រាស់ដោយក្តារចុច។', status: 'Website', statusKm: 'គេហទំព័រ', stack: ['React 18', 'HTML', 'CSS', 'JavaScript', 'React & ReactDOM CDN', 'SVG Icons'], accent: 'sage', initials: 'DM', image: '/image/Screenshot 2026-11-05 005439.png' },
+  { number: '03', title: '24-Hour Food', url: 'https://food-delivery-eight-jade-41.vercel.app', repo: 'https://github.com/yornrotha22-bit/food_delivery', type: 'Food delivery platform', typeKm: 'ប្រព័ន្ធដឹកជញ្ជូនអាហារ', description: 'A food delivery platform with customer, restaurant, rider, and super admin roles. Restaurants can list meals, customers can place orders, and riders handle deliveries.', descriptionKm: 'ប្រព័ន្ធដឹកជញ្ជូនអាហារដែលមានតួនាទីអតិថិជន ភោជនីយដ្ឋាន អ្នកដឹកជញ្ជូន និងអ្នកគ្រប់គ្រងធំ។ ភោជនីយដ្ឋានអាចដាក់ម្ហូបលក់ អតិថិជនអាចបញ្ជាទិញ ហើយអ្នកដឹកជញ្ជូនទទួលបន្ទុកដឹកជញ្ជូន។', status: 'Web app', statusKm: 'កម្មវិធីគេហទំព័រ', stack: ['React', 'Laravel','PostgreSQL'], accent: 'peach', initials: 'FD', image: '/image/food-delivery.jpg' },
+  { number: '04', title: 'Digital Menu', titleKm: 'ម៉ឺនុយឌីជីថល', url: 'https://khmerhouse-eight.vercel.app', repo: 'https://github.com/yornrotha22-bit/Khmer-House', type: 'Restaurant digital menu', typeKm: 'ម៉ឺនុយឌីជីថលសម្រាប់ភោជនីយដ្ឋាន', description: 'A bilingual restaurant menu guests can open on their phones by scanning a QR code. Browse food by category, search dishes, switch languages, and view photos, descriptions, prices, and Popular or Sold out labels. Includes Wi-Fi password copy and Google Maps directions in a responsive glassmorphism design with light and dark modes and keyboard focus support.', descriptionKm: 'ទំព័រម៉ឺនុយឌីជីថលពីរភាសា ដែលភ្ញៀវអាចបើកតាមទូរស័ព្ទដោយស្កេន QR Code។ អាចស្វែងរកមុខម្ហូប មើលតាមប្រភេទម្ហូបសំខាន់ ស៊ុប ភេសជ្ជៈ និងបង្អែម ប្តូរភាសា ព្រមទាំងមើលរូបថត ការពិពណ៌នា និងតម្លៃ។ មានស្លាកបង្ហាញមុខម្ហូបពេញនិយម ឬអស់ពីស្តុក ប៊ូតុងចម្លងពាក្យសម្ងាត់ Wi-Fi និងបើកទីតាំង Google Maps។ រចនាឱ្យសមនឹងអេក្រង់ផ្សេងៗ គាំទ្ររបៀបពន្លឺ និងងងឹត ព្រមទាំងការប្រើប្រាស់ដោយក្តារចុច។', status: 'Website', statusKm: 'គេហទំព័រ', stack: ['React 18', 'HTML', 'CSS', 'JavaScript', 'React & ReactDOM CDN', 'SVG Icons'], accent: 'sage', initials: 'DM', image: '/image/digital-menu.jpg' },
   {
-    number: '05', title: 'Prey Lang Forest', titleKm: 'ព្រៃឡង់', url: '',
+    number: '05', title: 'Prey Lang Forest', titleKm: 'ព្រៃឡង់', url: '', repo: 'https://github.com/yornrotha22-bit/prei',
     type: 'Conservation information website', typeKm: 'គេហទំព័រព័ត៌មានអភិរក្សធម្មជាតិ',
     description: 'A responsive information website introducing Prey Lang, its forests and wildlife, and conservation efforts. The content can be managed through an admin dashboard, with notifications for administrator sign-ins and messages submitted through the contact form.',
     descriptionKm: 'គេហទំព័រព័ត៌មានដែលណែនាំអំពីព្រៃឡង់ ព្រៃឈើ សត្វព្រៃ និងកិច្ចការអភិរក្សធម្មជាតិ។ គេហទំព័ររចនាឱ្យប្រើបានល្អលើទូរស័ព្ទ និងកុំព្យូទ័រ ហើយអាចគ្រប់គ្រងខ្លឹមសារតាមផ្ទាំងគ្រប់គ្រង។ ប្រព័ន្ធក៏ផ្ញើសារជូនដំណឹងអំពីការចូល Admin និងសារដែលបានផ្ញើតាមទំព័រទំនាក់ទំនង។',
@@ -197,12 +198,12 @@ export const projects = [
       presentationTitle: 'Short presentation script',
       presentation: 'This project is an information website about Prey Lang and nature conservation. I use Laravel and PHP for the backend, PostgreSQL to store data, and Filament for the admin dashboard. The frontend uses Blade, Tailwind CSS, and Alpine.js. Images are stored with Cloudinary, while the Telegram Bot API sends alerts about admin sign-ins and contact messages.',
     },
-    accent: 'sage', initials: 'PL', image: '/image/prey-lang-project.png'
+    accent: 'sage', initials: 'PL', image: '/image/prey-lang.jpg'
   },
 ]
 
 export const education = [
-  { period: 'Currently studying', institution: 'Royal University of Phnom Penh', program: 'Information Technology' },
+  { period: 'Currently studying', institution: 'Royal University of Phnom Penh', program: 'Computer Science' },
   { period: '2019 — 2024', institution: 'Hun Sen Tbaeng High School', program: 'High school education' },
 ]
 
